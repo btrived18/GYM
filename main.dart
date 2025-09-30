@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 void main() {
   runApp(const MyProfile());
 }
@@ -99,7 +98,6 @@ class _DoThingState extends State<DoThing> {
                     children: [
                       Column(
                         mainAxisSize: MainAxisSize.min,
-                        // crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
 
                           Icon(Icons.alarm,size: 30,color: Colors.orangeAccent,),
@@ -143,8 +141,6 @@ class _DoThingState extends State<DoThing> {
                     Icon(Icons.chevron_right,color: Colors.black26),
                   ],
                 ),
-
-
                         Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
@@ -213,13 +209,6 @@ Row(
 
   ],
 )
-            // ElevatedButton(onPressed: (){}, child: ,
-            // const <BottomNavigationBarItem>[
-            // BottomNavigationBarItem(icon: Icon(Icons.home),label: "Home",),
-            //   BottomNavigationBarItem(icon: Icon(Icons.fitness_center_outlined),label: "Workout",),
-            //   BottomNavigationBarItem(icon: Icon(Icons.bar_chart),label: "Statistics",),
-            //   BottomNavigationBarItem(icon: Icon(Icons.person),label: "Profile",),
-            // ]
             ],
           ),
         ],
@@ -228,3 +217,4 @@ Row(
     );
   }
 }
+
